@@ -73,25 +73,3 @@ non-padded tokens → dropout → linear classifier. Passing
 row (Table 6), which strips out the attention stage to isolate the
 Bi-LSTM's contribution — exactly how the paper frames the ablation
 (XLM-T alone → XLM-T+Bi-LSTM → full TTLD).
-
-## Archiving to Zenodo (for the journal's data/code availability requirement)
-
-1. Resolve the dataset size question in `DATASET_CARD.md` first —
-   the deposited data must match what Section 4.1 of the manuscript says.
-2. Either (a) push this folder to a GitHub repo and connect it to
-   Zenodo (zenodo.org → Account → GitHub → toggle the repo on → cut a
-   GitHub Release to trigger archiving), or (b) zip this folder and
-   upload it directly at zenodo.org → "New upload".
-3. Fill in `CITATION.cff`'s `repository-code` and `identifiers.value`
-   fields with the real GitHub URL and Zenodo DOI once you have them.
-4. Add the resulting DOI to the manuscript's Data Availability and
-   Code Availability statements.
-
-## A note on reproducing exact paper numbers
-
-Even with the correct 14,256-row dataset and matching hyperparameters,
-exact scores may drift a little from the paper due to library-version
-differences, GPU non-determinism in cuDNN kernels, and the specific
-train/val/test split (the paper doesn't publish a fixed random seed).
-`config.SEED` is fixed (42) so your own re-runs will at least be
-consistent with each other.
