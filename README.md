@@ -14,31 +14,6 @@ every model that appears in the paper's results section:
 results table behind. Everything else (`config.py`, `data_utils.py`,
 `metrics_utils.py`) is shared infrastructure.
 
-## ⚠️ Please check before you run this
-
-1. **Dataset size mismatch.** The dataset file you attached
-   (`dataset.xlsx`) has **3,564** rows (`Tweets`, `label`, `S/G`) — the
-   size of the original Amjad et al. threatening-tweets corpus. The
-   TTLD paper's Section 4.1 states the model was evaluated on
-   **14,256** samples (7,128 threatening / 7,128 non-threatening).
-   This code will run correctly on the 3,564-row file as-is, but your
-   numbers won't reproduce Table 6/8's exact figures until you point
-   `--data` at the larger 14,256-row file you used for the paper. As
-   instructed, the `S/G` (individual/group target) column is loaded
-   and immediately dropped — nothing here uses it.
-2. **Traditional DL baseline hyperparameters aren't in the paper.**
-   Table 1 pins down TTLD's and the PLMs' hyperparameters exactly, but
-   the paper never states the embedding dimension, hidden size, or
-   learning rate used for the from-scratch CNN/LSTM/BiLSTM/GRU/Bi-GRU
-   baselines in Table 8. `config.py` uses reasonable, clearly-commented
-   defaults (300-d embeddings, 128 hidden units, Adam @ 1e-3) — check
-   `DL_BASELINE_CONFIG` and adjust if your original run used different
-   values.
-3. Everything else (sequence length 128, batch size 16, 10 epochs,
-   dropout 0.2, Adam @ 2e-5, cross-entropy loss, 2 attention heads,
-   1-layer/128-unit Bi-LSTM, 70/10/20 stratified split) is taken
-   directly from Table 1 and Section 4.1/4.2 of the paper.
-
 ## Setup (Kaggle / Colab)
 
 ```bash
