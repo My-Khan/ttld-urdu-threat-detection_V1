@@ -1,0 +1,51 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite both the paper and this repository."
+title: "TTLD: Transformer-Based Threatening Language Detection in Urdu Social Media Text — Code Repository"
+type: software
+version: 1.0.0
+date-released: 2026-07-27
+license: MIT
+authors:
+  - family-names: "Khan"
+    given-names: "Wahab"
+    affiliation: "University of Science and Technology Bannu; Multimedia University"
+  - family-names: "Haq"
+    given-names: "Rafiul"
+    affiliation: "Tianjin University"
+  - family-names: "Khan"
+    given-names: "Ihsanullah"
+    affiliation: "University of Science and Technology Bannu"
+  - family-names: "Khan"
+    given-names: "Aurangzeb"
+    affiliation: "University of Science and Technology Bannu; Multimedia University"
+  - family-names: "Alam"
+    given-names: "Muhammad Mansoor"
+    affiliation: "Riphah International University Islamabad"
+  - family-names: "Mohd Su'ud"
+    given-names: "Mazliham Bin"
+    affiliation: "Multimedia University"
+# TODO: fill these in once you've created the repository / Zenodo record
+repository-code: "<add your GitHub repository URL here>"
+identifiers:
+  - type: doi
+    value: "<add your Zenodo DOI here after publishing>"
+    description: "Zenodo archive of this repository"
+preferred-citation:
+  type: article
+  title: "TTLD: Transformer-Based Threatening Language Detection in Urdu Social Media Text"
+  authors:
+    - family-names: "Khan"
+      given-names: "Wahab"
+    - family-names: "Haq"
+      given-names: "Rafiul"
+    - family-names: "Khan"
+      given-names: "Ihsanullah"
+    - family-names: "Khan"
+      given-names: "Aurangzeb"
+    - family-names: "Alam"
+      given-names: "Muhammad Mansoor"
+    - family-names: "Mohd Su'ud"
+      given-names: "Mazliham Bin"
+  journal: "Scientific Reports"
+  year: 2026
+  # TODO: fill in volume/pages/DOI once the paper is published
